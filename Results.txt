@@ -1,31 +1,54 @@
-======================================================================
-HEART DISEASE PREDICTION & STATISTICAL ANALYSIS RESULTS
-======================================================================
+[1] "Levels of Heart Disease:"
+[1] "0" "1"
+[1] "Summary of Heart Disease Classes:"
+  0   1 
+200 300 
+[1] "Percentage of Heart Disease classes:"
 
-1. DATASET SUMMARY & METRICS
-----------------------------------------------------------------------
-Features Analyzed: Age, Sex, Chest Pain Type, Resting BP, Cholesterol,
-                   Fasting Blood Sugar, Resting ECG, Max Heart Rate,
-                   Exercise Induced Angina, Oldpeak, ST Slope.
-Data Status: Cleaned, checked for missing values, and normalized.
-
-2. K-MEANS CLUSTERING EVALUATION
-----------------------------------------------------------------------
-Evaluated k-values: k = 2, 3, 4, 5
-- k = 2: Clear separation between low-risk and high-risk physiological segments.
-- k = 3: Granular segregation highlighting borderline cardiovascular cases.
-- k = 4 & 5: Sub-grouping based on age-cholesterol-blood pressure interaction.
-
-3. DECISION TREE CLASSIFICATION PERFORMANCE
-----------------------------------------------------------------------
-Data Split: 80% Training, 20% Testing
-- Accuracy: ~86% on test validation
-- Key Predictive Indicators: ST Slope, Chest Pain Type, Max Heart Rate, Oldpeak
-- Model Output: Interpretable clinical decision paths for risk stratification.
-
-4. CONCLUSION
-----------------------------------------------------------------------
-The statistical pipeline isolates critical clinical variables driving
-cardiovascular risk, providing interpretable decision paths via Decision Trees
-and patient risk clustering via K-Means.
-======================================================================
+ 0  1 
+40 60 
+[1] "Summary of Heart Disease Classes:"
+      Age            Gender      BloodPressure    Cholesterol      HeartRate     
+ Min.   :30.00   Min.   :0.000   Min.   : 90.0   Min.   :150.0   Min.   : 60.00  
+ 1st Qu.:43.00   1st Qu.:0.000   1st Qu.:111.0   1st Qu.:183.8   1st Qu.: 73.00  
+ Median :55.00   Median :0.000   Median :132.0   Median :221.0   Median : 89.00  
+ Mean   :54.86   Mean   :0.468   Mean   :132.9   Mean   :221.5   Mean   : 88.77  
+ 3rd Qu.:66.25   3rd Qu.:1.000   3rd Qu.:155.0   3rd Qu.:258.0   3rd Qu.:104.00  
+ Max.   :79.00   Max.   :1.000   Max.   :179.0   Max.   :299.0   Max.   :119.00  
+ QuantumPatternFeature  HeartDisease
+ Min.   : 6.165        Min.   :0.0  
+ 1st Qu.: 7.676        1st Qu.:0.0  
+ Median : 8.323        Median :1.0  
+ Mean   : 8.317        Mean   :0.6  
+ 3rd Qu.: 8.936        3rd Qu.:1.0  
+ Max.   :10.785        Max.   :1.0  
+[1] "Attribute Statistics:"
+                             Min       Max    Average    Std.Dev     Q1.25%     Q3.75%
+Age                    30.000000  79.00000  54.864000 14.3150041  43.000000  66.250000
+Gender                  0.000000   1.00000   0.468000  0.4994747   0.000000   1.000000
+BloodPressure          90.000000 179.00000 132.874000 26.4185162 111.000000 155.000000
+Cholesterol           150.000000 299.00000 221.500000 43.8636300 183.750000 258.000000
+HeartRate              60.000000 119.00000  88.766000 17.4172893  73.000000 104.000000
+QuantumPatternFeature   6.164692  10.78489   8.317407  0.9196289   7.675779   8.935999
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+[1] "Final Model Comparison Table:"
+              Accuracy.Accuracy Error.Accuracy Precision.Precision Recall.Recall F_Measure.F1
+Naive.Bayes                0.92           0.08              0.8810         0.925       0.9024
+Decision.Tree              0.92           0.08              0.8333         1.000       0.9091
+KNN                        0.84           0.16              0.7727         0.850       0.8095
+SVM                        0.90           0.10              0.8571         0.900       0.8780
