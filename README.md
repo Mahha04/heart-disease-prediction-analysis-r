@@ -15,10 +15,26 @@ A comprehensive data mining and statistical learning project built in R to analy
 - Key Techniques: Decision Trees, K-Means Clustering, Supervised & Unsupervised Learning, Feature Correlation
 
 ## Project Structure
-- heart_disease_analysis.R: Primary R script containing preprocessing, modeling, and plotting routines.
-- Heart Prediction Quantum Dataset.csv: Input clinical dataset containing patient health indicators.
+- heart_disease_analysis.R: Primary R script containing the preprocessing, modeling, and plotting routines.
+- Heart Prediction Quantum Dataset (1).csv: Input clinical dataset containing patient health indicators.
 - Results.txt: Model evaluation outputs and summary metrics.
 
-## Usage
-Open the R project or script in RStudio and execute:
-source("heart_disease_analysis.R")
+## Visualizations & Model Evaluation
+
+### 1. Decision Tree Architecture
+![Decision Tree](Decision_Tree.png)
+
+### 2. Feature Correlation Heatmap
+![Correlation Matrix](correlation_matrix.png)
+
+### 3. Patient Clustering (K-Means)
+![K-Means k=2](kmeans_k2.png)
+![K-Means k=3](kmeans_k3.png)
+![K-Means k=4](kmeans_k4.png)
+![K-Means k=5](kmeans_k5.png)
+
+### 4. Exploratory Data Distributions
+![Boxplots](Boxplots.png)
+![Histograms](Histograms.png)
+![Scatterplot Matrix](Scatterplot_Matrix.png)
+![Percentile Plots](Percentile_Plots.png)
